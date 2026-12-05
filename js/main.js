@@ -703,7 +703,7 @@ observeReveals();
 
 /* Promo flyer. Set to false to hide without removing the image. */
 (function(){
-  var FLYER_ENABLED = false;
+  var FLYER_ENABLED = true;
   var flyer = $('#flyer');
   var flyerClose = $('#flyer-close');
   function closeFlyer(){
